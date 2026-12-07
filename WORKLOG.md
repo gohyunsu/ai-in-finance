@@ -4,13 +4,17 @@
 
 | 장 | 사이트 경로 | 원고 | 슬라이드 수 | 핵심 연결 |
 | --- | --- | --- | ---: | --- |
-| 01 | `lecture/01.html` | `content/01-foundations.md` | 33 | 예측의 가치 → 업무 병목 → 시장 균형 → 금융 예측 |
-| 02 | `lecture/02.html` | `content/02-language-models.md` | 30 | 사전 → 임베딩·어텐션 → 학습 목표 → 검증·유인 |
-| 03 | `lecture/03.html` | `content/03-regularization.md` | 62 | 표본외 실패 → 추정오차 → 능형·라쏘 → 검증 |
-| 04 | `lecture/04.html` | `content/04-cross-section.md` | 65 | 특성·롱숏 → 여섯 범주 → 위험·가격오류·우연 → 재현 |
-| 4B | `lecture/4B.html` | `content/4B-toolbox.md` | 43 | 선형 모형 → PCA → 나무 → 신경망 → 검증 |
-| 4C | `lecture/4C.html` | `content/4C-empirical-ml.md` | 37 | 기업 특성 → 시간 순서 검증 → 예측력 → 포트폴리오와 비용 |
-| 05 | `lecture/05.html` | `content/05-leveraged-etfs.md` | 61 | ETF 설정·환매 → 일일 리밸런싱 → 복리 → 차입 제약 → 시장 충격 |
+| Session 1A | `lecture/session-1a.html` | `content/01-foundations.md` | 33 | 예측의 가치 → 업무 병목 → 시장 균형 → 금융 예측 |
+| Session 1B | `lecture/session-1b.html` | `content/02-language-models.md` | 30 | 사전 → 임베딩·어텐션 → 학습 목표 → 검증·유인 |
+| Session 2 | `lecture/session-2.html` | `content/03-regularization.md` | 62 | 표본외 실패 → 추정오차 → Ridge·Lasso → 검증 |
+| Session 4A | `lecture/session-4a.html` | `content/04-cross-section.md` | 65 | 특성·롱숏 → 위험·가격오류·우연 → 재현 |
+| Leveraged ETFs | `lecture/leveraged-etfs.html` | `content/05-leveraged-etfs.md` | 61 | 설정·환매 → 일일 리밸런싱 → 복리 → 차입 제약 → 시장 충격 |
+| Session 4B | `lecture/session-4b.html` | `content/4B-toolbox.md` | 43 | 선형 모형 → PCA → 나무 → 신경망 → 검증 |
+| Session 4C | `lecture/session-4c.html` | `content/4C-empirical-ml.md` | 37 | 기업 특성 → 시간 순서 검증 → 예측력 → 포트폴리오와 비용 |
+| Session 5 | `lecture/session-5.html` | `content/S5-bond-risk-premia.md` | 78 | 선도금리 → 위험프리미엄 → 스패닝 → 시점 오류 정정 |
+| Session 6A | `lecture/session-6a.html` | `content/6A-news-returns.md` | 59 | 뉴스 판단 → 첫 반응과 드리프트 → 주문과 비용 |
+| Session 6B | `lecture/session-6b.html` | `content/6B-embeddings-news-probabilities.md` | 40 | 임베딩과 Ridge → 순수 뉴스 → 답변 확률 |
+| Session 6C | `lecture/session-6c.html` | `content/6C-lookahead-and-reliability.md` | 56 | 기억 검정 → 실시간 평가 → 추세 연장과 과신 |
 
 ## 수학적 연결
 
@@ -24,7 +28,7 @@
 
 연구의 핵심 주장은 가능한 곳에서 논문 원문과 공식 사후 분석으로 연결했다. 사례 수치가 기간, 표본, 기준모형에 민감하면 일반 법칙으로 단정하지 않고 비교 조건을 함께 적었다. 특히 표본내 적합과 미래 예측, 통계적 재현과 거래 가능한 수익을 구분했다.
 
-## 빌드와 검증
+## 초기 빌드와 검증
 
 - 4개 페이지에서 순서가 빠지지 않은 190개 슬라이드 섹션을 생성했다.
 - 각 슬라이드에 개념의 전제, 수치 예시, 경제적 해석 또는 검증상 주의점을 추가해 모든 해설을 세 개 이상의 설명 문단으로 구성했다.
@@ -376,3 +380,10 @@
 - 아홉 장의 21개 슬라이드에서 예제와 해석을 다듬었다. 빠른 요약의 지연 절감액과 검토비의 손익분기점을 같은 예제에 모았고, 확률 보정을 모형의 확신과 실제 연체율에 연결했다. 한 해 수익률의 표준편차와 평균 추정치의 표준오차를 나눠 읽도록 정리했다.
 - 국내 레버리지 ETF의 현물·선물 기초지수를 운용사 자료와 대조했다. ETF 순자산가치와 실제 체결 수익을 구분하고, 장기채의 로그가격 변화와 실제 가격 하락률을 함께 계산했다. 뉴스에서는 언어모형의 답변 확률과 거래 구간의 관측 상승 빈도를 구별했다.
 - 예시 계산과 강의 링크를 검증하고 467개 슬라이드의 번호를 대조했다. 전체 강의의 수식과 이미지를 1440px·390px 화면에서 확인했다.
+
+## 뉴스 예측과 시점 검증
+
+- Session 6A의 분류기 학습·시험 절차를 슬라이드 57에 추가했다. 뒤의 두 슬라이드는 갱신된 자료의 순서에 맞췄다. Session 6B 40개, Session 6C 56개의 슬라이드별 해설을 추가했다.
+- 모멘텀의 정렬 날짜와 보유 수익, 나무 분할의 제곱오차, 거래비용 후 성과를 예제로 연결했다. 채권에서는 선도 스프레드의 두 회귀 기울기가 1로 합쳐지는 이유와, 학습과 시험에 겹친 수익률의 공분산을 설명했다. 채권 신경망의 정정 전 최고 점수와 특정 구조의 점수를 구분했다.
+- 뉴스 예측의 시점 검증을 자료, 모형의 학습 마감일, 실제로 주문할 수 있는 시각에 연결했다. 모형의 답변 확률과 실제 적중률, 실적발표 회귀의 설명력과 거래 성과를 각각 비교했다.
+- 11개 장의 564개 이미지와 수식을 1440px·390px에서 불러오고 840개 내부 링크 및 예제 계산을 검사했다. 검색, 다른 강의로 이어지는 링크, 펼친 수식과 확대 이동을 직접 확인했다. 확대 화면의 끝 슬라이드에서 버튼이 비활성화돼도 방향키가 작동하도록 수정했다.

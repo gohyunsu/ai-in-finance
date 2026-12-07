@@ -47,8 +47,8 @@ zoomButtons.forEach((button,index)=>button.addEventListener('click',()=>{
 }));
 zoomPrevious.addEventListener('click',()=>showZoom(zoomIndex-1));
 zoomNext.addEventListener('click',()=>showZoom(zoomIndex+1));
-slideDialog.addEventListener('keydown',e=>{
-  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+document.addEventListener('keydown',e=>{
+  if(slideDialog.open&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){
     e.preventDefault();
     showZoom(zoomIndex+(e.key==='ArrowLeft'?-1:1));
   }
